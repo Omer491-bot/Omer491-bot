@@ -58,10 +58,10 @@
 <picture>
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FSentinel-Council%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=light"
+    srcset="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2Fai-craft-profile%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=light"
   />
   <img
-    src="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FSentinel-Council%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=dark"
+    src="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2Fai-craft-profile%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=dark"
     width="100%"
     alt="omer491-bot selected projects"
   />
@@ -70,27 +70,28 @@
 
 <td width="42%" valign="top">
 <h3>
-  <a href="https://github.com/Omer491-bot/Sentinel-Council">
-    Sentinel Council
+  <a href="https://github.com/Omer491-bot/ai-craft-profile">
+    AI Craft Profile
   </a>
 </h3>
 
 <p>
-A multi-model AI governance and validation system designed to deliver reliable, high-confidence outputs. It orchestrates multiple large language models to independently reason, evaluate responses, and validate results.
+An AI-powered profile crafting application designed to help users create, customize, and enhance professional profiles using AI.
 </p>
 
 <p>
-<sub>Multi-Model AI · LLM Orchestration · AI Governance · Response Validation</sub>
+<sub>AI Integration · Profile Generation · Web Development</sub>
 </p>
 
 <p>
-  <a href="https://github.com/Omer491-bot/Sentinel-Council">
+  <a href="https://github.com/Omer491-bot/ai-craft-profile">
     Read the repository →
   </a>
 </p>
 </td>
 </tr>
 </table>
+
 
 
 <table width="100%">
