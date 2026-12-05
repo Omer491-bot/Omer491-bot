@@ -1,16 +1,115 @@
-<h1 align="center">Hi 👋, I'm Omer</h1>
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhmmad-omer-5634b6240/) 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · omer491-bot</sub></p>
+<h1>omer491-bot</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Gulp](https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Omer491-bot&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Omer491-bot&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Omer491-bot&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p><a href="https://github.com/omer491-bot">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/154914796?v=4" width="180" alt="omer491-bot GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=Omer491-bot&icon=0&color=0)](https://visitcount.itsvg.in)
+<h2>What teams can evaluate quickly</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · CSS · C++ · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>24 repositories · 5 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>7 contributions · 4 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>24</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=omer491-bot"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="omer491-bot GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FCart-management-System%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FCart-management-System%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=dark" width="100%" alt="omer491-bot selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Omer491-bot/Cart-management-System">Cart-management-System</a></h3>
+<p>A cart managment systen where user can add or drop things</p>
+<p><sub>⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/Omer491-bot/Cart-management-System">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/Omer-s--portfolio">Omer-s--portfolio</a></h3><p>MY portfolio where you can get my all details</p><p><sub>HTML · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/Weather-app">Weather-app</a></h3><p>AN small light beautiful app to tell weather</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/An-Interactive-Web-Design-Sample">An-Interactive-Web-Design-Sample</a></h3><p>An Interactive Web Design Sample</p><p><sub>CSS · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="omer491-bot technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>71% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="omer491-bot contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/omer491-bot">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>omer491-bot · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=omer491-bot">GitSkins</a></sub></p>
