@@ -94,13 +94,29 @@ An AI-powered profile crafting application designed to help users create, custom
 
 
 
+
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/Omer-s--portfolio">Personal Portfolio</a></h3><p>A personal portfolio showcasing my development work, technical skills, and professional background.</p><p><sub>HTML · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/Weather-app">Weather App</a></h3><p>A lightweight weather application featuring a simple interface and weather information.</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Omer491-bot/An-Interactive-Web-Design-Sample">Interactive Web Design</a></h3><p>An interactive web design project demonstrating frontend development and CSS styling.</p><p><sub>CSS · ⭐ 0</sub></p></td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Omer491-bot/Sentinel-Council">Sentinel Council</a></h3>
+<p>A multi-model AI governance and validation system that orchestrates multiple LLMs to independently reason, evaluate responses, and deliver reliable, high-confidence outputs.</p>
+<p><sub>AI · Multi-Model LLM</sub></p>
+</td>
+
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Omer491-bot/Weather-app">Weather App</a></h3>
+<p>A lightweight weather application featuring a simple interface and weather information.</p>
+<p><sub>JavaScript · ⭐ 1</sub></p>
+</td>
+
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Omer491-bot/Cart-management-System">Cart Management System</a></h3>
+<p>A web-based cart management application for adding, removing, and managing shopping items.</p>
+<p><sub>Web Development · ⭐ 1</sub></p>
+</td>
 </tr>
 </table>
+
 
 <h2>Technical toolkit</h2>
 
