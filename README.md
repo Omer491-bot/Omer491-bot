@@ -51,22 +51,47 @@
 
 <h2>Selected work</h2>
 
+
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FCart-management-System%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FCart-management-System%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=dark" width="100%" alt="omer491-bot selected projects" />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FSentinel-Council%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=light"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/projects?username=omer491-bot&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154914796%3Fv%3D4&repos=omer491-bot%2FSentinel-Council%2Comer491-bot%2FOmer-s--portfolio%2Comer491-bot%2FWeather-app%2Comer491-bot%2FAn-Interactive-Web-Design-Sample&v=recruiter-projects-1&mode=dark"
+    width="100%"
+    alt="omer491-bot selected projects"
+  />
 </picture>
 </td>
+
 <td width="42%" valign="top">
-<h3><a href="https://github.com/Omer491-bot/Cart-management-System">Cart Management System</a></h3>
-<p>A web-based cart management application for adding, removing, and managing shopping items.</p>
-<p><sub>⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/Omer491-bot/Cart-management-System">Read the repository →</a></p>
+<h3>
+  <a href="https://github.com/Omer491-bot/Sentinel-Council">
+    Sentinel Council
+  </a>
+</h3>
+
+<p>
+A multi-model AI governance and validation system designed to deliver reliable, high-confidence outputs. It orchestrates multiple large language models to independently reason, evaluate responses, and validate results.
+</p>
+
+<p>
+<sub>Multi-Model AI · LLM Orchestration · AI Governance · Response Validation</sub>
+</p>
+
+<p>
+  <a href="https://github.com/Omer491-bot/Sentinel-Council">
+    Read the repository →
+  </a>
+</p>
 </td>
 </tr>
 </table>
+
 
 <table width="100%">
 <tr>
