@@ -118,6 +118,7 @@ An AI-powered profile crafting application designed to help users create, custom
 </table>
 
 
+
 <h2>Technical toolkit</h2>
 
 <p align="center">
@@ -127,19 +128,47 @@ An AI-powered profile crafting application designed to help users create, custom
 </picture>
 </p>
 
+<h3>Programming Languages</h3>
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>Frontend & backend</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>AI & backend</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>Application development</sub></td>
-<td width="20%" align="center"><strong>HTML/CSS</strong><br /><sub>Frontend development</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>Programming fundamentals</sub></td>
+<td width="25%" align="center"><strong>JavaScript</strong></td>
+<td width="25%" align="center"><strong>TypeScript</strong></td>
+<td width="25%" align="center"><strong>Python</strong></td>
+<td width="25%" align="center"><strong>C++</strong></td>
+</tr>
+<tr>
+<td width="25%" align="center"><strong>C#</strong></td>
+<td width="25%" align="center"><strong>SQL</strong></td>
+<td width="25%" align="center"><strong>HTML5</strong></td>
+<td width="25%" align="center"><strong>CSS3</strong></td>
 </tr>
 </table>
 
-<p align="center">
-<strong>Frameworks & Tools:</strong> React · Next.js · Node.js · Express.js · FastAPI · MongoDB · Supabase · Electron · n8n · Solana · AWS
+<h3>Frameworks & Libraries</h3>
+<p>
+React · Next.js · Node.js · Express.js · FastAPI · ASP.NET · .NET · Electron
 </p>
+
+<h3>Databases & Backend</h3>
+<p>
+MongoDB · Supabase · PostgreSQL · REST APIs · Authentication · Database Design
+</p>
+
+<h3>AI & Automation</h3>
+<p>
+LLM Integration · Multi-Model AI Systems · AI Agents · n8n · Prompt Engineering · AI API Integration
+</p>
+
+<h3>Cloud & DevOps</h3>
+<p>
+AWS · IAM · Amazon S3 · EC2 · VPC · Git · GitHub · Oracle Cloud
+</p>
+
+<h3>Blockchain & Web3</h3>
+<p>
+Solana · Phantom Wallet · Web3 Integration
+</p>
+
 
 <h2>Consistency signal</h2>
 
